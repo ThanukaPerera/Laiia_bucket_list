@@ -1,0 +1,106 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-dm-sans), sans-serif;
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-heading: var(--font-cormorant), Georgia, serif;
+  --font-hand: var(--font-caveat), cursive;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--foreground);
+  --color-popover: var(--card);
+  --color-popover-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--foreground);
+  --color-destructive: var(--primary);
+  --color-border: var(--border);
+  --color-input: var(--border);
+  --color-ring: var(--primary);
+  --color-sage: var(--sage);
+  --color-sage-light: var(--sage-light);
+  --color-blush: var(--blush);
+  --color-rose-ink: var(--rose-ink);
+  --color-tape: var(--tape);
+
+  --radius-xs: 5px;
+  --radius-sm: 6px;
+  --radius-md: 9px;
+  --radius-lg: 12px;
+  --radius-xl: 18px;
+
+  --shadow-paper: 0 6px 24px oklch(0.4 0.03 30 / 0.045);
+  --shadow-polaroid: 0 3px 12px oklch(0.35 0.024 30 / 0.1);
+}
+
+/* Lovable's breakpoints: 760px, 1050px and 1440px. */
+@theme {
+  --breakpoint-tablet: 47.5625rem;
+  --breakpoint-desktop: 65.6875rem;
+  --breakpoint-wide: 90rem;
+}
+
+:root {
+  --background: oklch(0.985 0.012 78);
+  --foreground: oklch(0.35 0.024 30);
+  --card: oklch(0.997 0.005 65);
+  --primary: oklch(0.57 0.078 13);
+  --primary-foreground: oklch(0.99 0.006 70);
+  --secondary: oklch(0.935 0.032 14);
+  --muted: oklch(0.95 0.014 65);
+  --muted-foreground: oklch(0.53 0.028 32);
+  --accent: oklch(0.94 0.035 16);
+  --border: oklch(0.9 0.022 43);
+  --sage: oklch(0.69 0.04 132);
+  --sage-light: oklch(0.95 0.02 130);
+  --blush: oklch(0.92 0.035 13);
+  --rose-ink: oklch(0.51 0.06 13);
+  --tape: oklch(0.9 0.024 70 / 0.65);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background font-sans text-sm text-foreground antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-serif font-medium;
+  }
+  p {
+    @apply leading-[1.8] text-muted-foreground;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 4px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}
