@@ -26,7 +26,7 @@ export function MemoryFormDialog({ open, memory, defaultCollection, onClose }: M
       open={open}
       onClose={onClose}
       title={memory ? "Edit this memory" : "Keep a little memory"}
-      description="Add your photographs and the story behind them. Only you and Thanuka can see your scrapbook."
+      description="Add your photographs and the story behind them."
     >
       <MemoryForm memory={memory} defaultCollection={defaultCollection} onSaved={onClose} />
     </JoyDialog>

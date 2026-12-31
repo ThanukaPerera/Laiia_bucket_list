@@ -99,7 +99,6 @@ function AdventureForm({ adventure, onClose }: { adventure: Adventure; onClose: 
         )}
       </div>
       <InlineFeedback result={result} />
-      <SmallNote>Only you and Thanuka can see your reflections and photographs.</SmallNote>
     </>
   );
 }

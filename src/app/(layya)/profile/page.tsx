@@ -6,7 +6,7 @@ import { getJourney, getProfile } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "My Profile",
-  description: "Your own little corner: your profile, private reflections and your journey of little joys.",
+  description: "Your own little corner: your profile, reflections and your journey of little joys.",
 };
 
 export default function ProfilePage() {

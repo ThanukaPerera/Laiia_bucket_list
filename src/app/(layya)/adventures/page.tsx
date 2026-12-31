@@ -49,8 +49,7 @@ async function Adventures() {
     <>
       <Journey compact progress={{ total: adventures.length, completed }} />
       <FeatureNote title="At your own pace.">
-        Choose an adventure, add photos, and write about how it felt. Only you and Thanuka can see
-        your reflections.
+        Choose an adventure, add photos, and write about how it felt.
       </FeatureNote>
       <AdventureBoard adventures={adventures} />
     </>

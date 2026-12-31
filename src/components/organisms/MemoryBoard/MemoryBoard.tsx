@@ -69,7 +69,7 @@ export function MemoryBoard({ memories, readOnly = false }: MemoryBoardProps) {
             </JoyButton>
           </PageIntro>
           <FeatureNote title="Your own little scrapbook.">
-            Upload your photographs, add dates and notes, and collect your favourite days. Only you and Thanuka can see them.
+            Upload your photographs, add dates and notes, and collect your favourite days.
             {memories.length === 0 && " The pictures below are just inspiration until you add your first."}
           </FeatureNote>
         </>
